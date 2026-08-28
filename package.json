@@ -1,0 +1,17 @@
+{
+  "name": "orangehrm-playwright-framework",
+  "version": "1.0.0",
+  "description": "Playwright + TypeScript automation framework for OrangeHRM Employee Lifecycle Management",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:ui": "npx playwright test tests/employeeLifecycle.spec.ts",
+    "test:headed": "npx playwright test tests/employeeLifecycle.spec.ts --headed",
+    "report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.47.0",
+    "@types/node": "^20.19.43",
+    "dotenv": "^17.4.2",
+    "typescript": "^5.5.4"
+  }
+}
